@@ -4,9 +4,12 @@ Official repository for the paper *Temporal Action Detection for Longer Form Aus
 
 **Code coming soon.**
 
+
 ## Dataset
 
 [AFL-TAD on Hugging Face](https://huggingface.co/datasets/RHGY8597/AFL-TAD) provides videos and temporal annotations for kicks, passes, marks and contested marks.
+
+
 
 ## Temporal Action Detection example
 
